@@ -1,4 +1,14 @@
-# Sofia — site
+# Sofiarte · Portfólio de Tatuagem
+
+Site para apresentar o trabalho de Sofia, tatuadora em Maceió. A página reúne a galeria, trabalhos cicatrizados e a seção Ressignificar.
+
+## O que demonstrar
+
+Navegue pelas séries de trabalhos e use a seção de contato para entender como começa um orçamento.
+
+**Tecnologias** · HTML, CSS e JavaScript
+
+## Guia do projeto
 
 Site/portfólio da tatuadora Sofia ([@sofiarte_tattoo](https://www.instagram.com/sofiarte_tattoo/)), Maceió/AL.
 
